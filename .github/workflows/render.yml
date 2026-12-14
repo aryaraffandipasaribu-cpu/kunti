@@ -87,7 +87,8 @@ jobs:
           pattern: part-*
           merge-multiple: true
           path: parts
-      - name: Gabung potongan dan pasang suara
+            - name: Pasang ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
         run: |
           cd parts
           for i in 0 1 2 3 4 5 6 7 8 9; do echo "file 'part_$i.mp4'" >> list.txt; done
